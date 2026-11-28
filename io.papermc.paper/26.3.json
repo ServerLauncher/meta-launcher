@@ -4,10 +4,23 @@
   "mcVersion": "26.3",
   "builds": [
     {
+      "build": "264",
+      "type": "stable",
+      "releaseTime": "2026-11-28T12:56:16Z",
+      "recommended": true,
+      "download": {
+        "name": "paper-26.3-264.jar",
+        "url": "https://fill-data.papermc.io/v1/objects/0cea5c31971b552f794b173d1fdef0f90719ad5ecb70b57c1acda9abb528f04c/paper-26.3-264.jar",
+        "sha1": null,
+        "sha256": "0cea5c31971b552f794b173d1fdef0f90719ad5ecb70b57c1acda9abb528f04c",
+        "md5": null
+      }
+    },
+    {
       "build": "263",
       "type": "stable",
       "releaseTime": "2026-11-26T11:36:06Z",
-      "recommended": true,
+      "recommended": false,
       "download": {
         "name": "paper-26.3-263.jar",
         "url": "https://fill-data.papermc.io/v1/objects/949a1b05063d5bfd9ca324509d1d4726f2051e5bc81bc5f6f5d96f56f3a6e392/paper-26.3-263.jar",
