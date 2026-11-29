@@ -814,6 +814,26 @@
     "windows-x64": [
       {
         "checksum": {
+          "hash": "24c1162da5716dc261a57544a9a97ab302f5b3bd425ebea68769a39a29af3efe",
+          "type": "sha256"
+        },
+        "downloadType": "archive",
+        "name": "eclipse_temurin_jre8.0.514+1",
+        "releaseTime": "2026-11-29T16:04:34Z",
+        "releaseName": "jdk8u514-b01",
+        "recommended": true,
+        "packageType": "jre",
+        "url": "https://github.com/adoptium/temurin8-binaries/releases/download/jdk8u514-b01/OpenJDK8U-jre_x64_windows_hotspot_8u514b01.zip",
+        "vendor": "eclipse",
+        "versionInfo": {
+          "build": 1,
+          "major": 8,
+          "minor": 0,
+          "security": 514
+        }
+      },
+      {
+        "checksum": {
           "hash": "ae1ae12f817d7735477c6555107eece73854da0654da69077309ef9bff0b78bf",
           "type": "sha256"
         },
