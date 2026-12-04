@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "uid": "net.minecraft",
+  "mcVersion": "26.4-rc-1",
+  "builds": [
+    {
+      "build": null,
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T12:29:10+00:00",
+      "recommended": false,
+      "download": {
+        "name": "minecraft_server.26.4-rc-1.jar",
+        "url": "https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar",
+        "sha1": "5beed0a6d37bae91cc6553a71298a7c3db0af5e8",
+        "sha256": null,
+        "md5": null
+      },
+      "javaMajor": 25
+    }
+  ]
+}

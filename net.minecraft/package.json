@@ -7,6 +7,12 @@
   ],
   "versions": [
     {
+      "mcVersion": "26.4-rc-1",
+      "sha256": "b63f73f5937c9c2c591778e428b71fdd63f660625343f1a1722a99bdf23a0271",
+      "url": "net.minecraft/26.4-rc-1.json",
+      "type": "snapshot"
+    },
+    {
       "mcVersion": "26.4-pre-3",
       "sha256": "7c157c40b3d50b1b59eda0749f236d07d3882c4f998cb428a067ed25d1e0623c",
       "url": "net.minecraft/26.4-pre-3.json",
@@ -5107,15 +5113,15 @@
       "type": "release"
     },
     {
-      "mcVersion": "1.4.5",
-      "sha256": "8609453657f63615d48c5c4e9fe47eb4907bf49c5d50376c6e18a4a7f2e6a42a",
-      "url": "net.minecraft/1.4.5.json",
-      "type": "release"
-    },
-    {
       "mcVersion": "1.4.6",
       "sha256": "d24a9880cc91668a7ef4145de7832b38b57f8af43f02f7a7bdee5fbc02e3e6c0",
       "url": "net.minecraft/1.4.6.json",
+      "type": "release"
+    },
+    {
+      "mcVersion": "1.4.5",
+      "sha256": "8609453657f63615d48c5c4e9fe47eb4907bf49c5d50376c6e18a4a7f2e6a42a",
+      "url": "net.minecraft/1.4.5.json",
       "type": "release"
     },
     {
