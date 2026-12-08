@@ -3,9 +3,15 @@
   "uid": "net.minecraft",
   "name": "Mojang",
   "recommended": [
-    "26.3"
+    "26.4"
   ],
   "versions": [
+    {
+      "mcVersion": "26.4",
+      "sha256": "fe3158501cb00808f34da9dfd9a73c6d1782ad3e0ee902044072c7a4845ea078",
+      "url": "net.minecraft/26.4.json",
+      "type": "release"
+    },
     {
       "mcVersion": "26.4-rc-2",
       "sha256": "33e1d3b47ed900f99167d56a0971385503cba1511d914c80aedc484716de0053",
@@ -4939,15 +4945,15 @@
       "type": "release"
     },
     {
-      "mcVersion": "13w37b",
-      "sha256": "50d7312d700c517352c8fb8921a21b866a44864c33e34692fda3c4076846742f",
-      "url": "net.minecraft/13w37b.json",
-      "type": "snapshot"
-    },
-    {
       "mcVersion": "1.6.3",
       "sha256": "fabb1e2f43a2f0842fbd9c7114400c0adb429474dc3b6e4f181151658d898450",
       "url": "net.minecraft/1.6.3.json",
+      "type": "snapshot"
+    },
+    {
+      "mcVersion": "13w37b",
+      "sha256": "50d7312d700c517352c8fb8921a21b866a44864c33e34692fda3c4076846742f",
+      "url": "net.minecraft/13w37b.json",
       "type": "snapshot"
     },
     {

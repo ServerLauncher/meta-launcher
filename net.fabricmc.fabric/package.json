@@ -3,9 +3,14 @@
   "uid": "net.fabricmc.fabric",
   "name": "Fabric",
   "recommended": [
-    "26.3"
+    "26.4"
   ],
   "versions": [
+    {
+      "mcVersion": "26.4",
+      "sha256": "41253e6a6c1643528e3e5e3220dd7f0420602225e1d865feaa365bc863d64aa9",
+      "url": "net.fabricmc.fabric/26.4.json"
+    },
     {
       "mcVersion": "26.4-rc-2",
       "sha256": "d502ba2d5b178f9e3e28b0eda9bd18d29623a9f6fdb53a55264dd593e45f98bd",
