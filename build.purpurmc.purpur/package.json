@@ -3,9 +3,15 @@
   "uid": "purpur",
   "name": "Purpur",
   "recommended": [
-    "26.3"
+    "26.4"
   ],
   "versions": [
+    {
+      "mcVersion": "26.4",
+      "sha256": "3dbb856163b655ed4ce3aa4b0a394b6d75f9d72ee8e675a118f3b938326b7256",
+      "url": "build.purpurmc.purpur/26.4.json",
+      "latestBuild": "2663"
+    },
     {
       "mcVersion": "26.3",
       "sha256": "da39edec32b907a27cad68e9939d1d79a671d2beabec96c40558d4947fb4cf04",
