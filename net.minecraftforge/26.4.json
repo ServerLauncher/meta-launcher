@@ -4,6 +4,32 @@
   "mcVersion": "26.4",
   "builds": [
     {
+      "build": "26.4-67.0.2",
+      "type": "snapshot",
+      "releaseTime": "2026-12-11T01:12:02+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-26.4-67.0.2-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.2/forge-26.4-67.0.2-installer.jar",
+        "sha1": "d2dc9e65850edd65d0486d44ed9b88fff470f9c4",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4-67.0.1",
+      "type": "snapshot",
+      "releaseTime": "2026-12-11T01:00:08+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-26.4-67.0.1-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.1/forge-26.4-67.0.1-installer.jar",
+        "sha1": "6979668fce1cb4860d2a0be1c69964fe52e45700",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
       "build": "26.4-67.0.0",
       "type": "snapshot",
       "releaseTime": "2026-12-10T02:03:16+00:00",

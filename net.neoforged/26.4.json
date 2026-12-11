@@ -4,6 +4,162 @@
   "mcVersion": "26.4",
   "builds": [
     {
+      "build": "26.4.0.16-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T23:33:07.937359+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.16-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.16-beta/neoforge-26.4.0.16-beta-installer.jar",
+        "sha1": "7e19a24e68fec8728b8d1b7e34a88014ed205b60",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.15-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T22:31:24.223341+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.15-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.15-beta/neoforge-26.4.0.15-beta-installer.jar",
+        "sha1": "bbb6627ed8b5d9e371513f9041c31c308d716863",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.14-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T22:27:46.748565+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.14-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.14-beta/neoforge-26.4.0.14-beta-installer.jar",
+        "sha1": "cce27f8eee21e02d7a2f2445956f8cd49c8585b3",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.13-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T22:24:46.892307+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.13-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.13-beta/neoforge-26.4.0.13-beta-installer.jar",
+        "sha1": "5a4ce0d0b6cc3f7b1d943aaaf25122dc531ac002",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.12-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T22:21:19.680457+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.12-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.12-beta/neoforge-26.4.0.12-beta-installer.jar",
+        "sha1": "674dd1a216a98598ea2a75a4247acb1a7a8abc37",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.11-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T22:17:28.126227+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.11-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.11-beta/neoforge-26.4.0.11-beta-installer.jar",
+        "sha1": "ba0f1c0bbb5edd0c20e77365c09976f3a2a2fa44",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.10-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T21:49:17.029459+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.10-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.10-beta/neoforge-26.4.0.10-beta-installer.jar",
+        "sha1": "814288f59c3bcfdecda528b7755dfef8da6a22cc",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.9-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T16:11:03.723327+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.9-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.9-beta/neoforge-26.4.0.9-beta-installer.jar",
+        "sha1": "124468069e61a49c5088ac8736bf954437f27efb",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.8-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T16:06:43.300234+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.8-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.8-beta/neoforge-26.4.0.8-beta-installer.jar",
+        "sha1": "feaa7e64cc395a852ff37a16ec1e11c535233bd4",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.7-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T15:48:55.282222+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.7-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.7-beta/neoforge-26.4.0.7-beta-installer.jar",
+        "sha1": "5f369355c24a684e8d1144ed3ba5f8f8d3032a37",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.6-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T15:41:01.144194+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.6-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.6-beta/neoforge-26.4.0.6-beta-installer.jar",
+        "sha1": "f82de406b01f435cac8ac03ebcfe9aea19bd7b21",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.5-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-10T15:29:15.115262+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.5-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.5-beta/neoforge-26.4.0.5-beta-installer.jar",
+        "sha1": "3c9cf3a021ba2c2db7b5e468fbf8181c23dbf5d5",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
       "build": "26.4.0.4-beta",
       "type": "snapshot",
       "releaseTime": "2026-12-09T21:25:54.564730+00:00",
