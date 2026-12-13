@@ -4,10 +4,23 @@
   "mcVersion": "1.21.11",
   "builds": [
     {
+      "build": "133",
+      "type": "stable",
+      "releaseTime": "2026-12-12T19:24:53Z",
+      "recommended": true,
+      "download": {
+        "name": "paper-1.21.11-133.jar",
+        "url": "https://fill-data.papermc.io/v1/objects/2b1e11c038d4ea44d7932c3bbd00c41b120f7e5b7824dd008fdc4dd18e5e8db1/paper-1.21.11-133.jar",
+        "sha1": null,
+        "sha256": "2b1e11c038d4ea44d7932c3bbd00c41b120f7e5b7824dd008fdc4dd18e5e8db1",
+        "md5": null
+      }
+    },
+    {
       "build": "132",
       "type": "stable",
       "releaseTime": "2026-05-11T11:43:09Z",
-      "recommended": true,
+      "recommended": false,
       "download": {
         "name": "paper-1.21.11-132.jar",
         "url": "https://fill-data.papermc.io/v1/objects/5ffef465eeeb5f2a3c23a24419d97c51afd7dbb4923ff42df9a3f58bba1ccfba/paper-1.21.11-132.jar",
