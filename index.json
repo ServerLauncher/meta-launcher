@@ -1,17 +1,17 @@
 {
   "formatVersion": 1,
-  "generatedAt": "2026-12-14T13:20:19.223117+00:00",
+  "generatedAt": "2026-12-15T09:02:19.221091+00:00",
   "platforms": [
     {
       "uid": "net.minecraft",
       "name": "Mojang",
-      "sha256": "5e096d431fff454b661eb422a7a6d33c26c36b216f0a6907890261c2a253dcde",
+      "sha256": "b55c7edab0b80354c676e3557886b6abae50d80bbbcc437e17c9d56c3103419e",
       "url": "net.minecraft/package.json"
     },
     {
       "uid": "io.papermc.paper",
       "name": "Paper",
-      "sha256": "9138d8c4e792cca41dab58326481ee7be3eafd7ef94207765c98a4134600c61d",
+      "sha256": "ba7741db996a002c5ac51decf27e3ac9e41b98ff9370fb79410554e22401d7a3",
       "url": "io.papermc.paper/package.json"
     },
     {
@@ -23,13 +23,13 @@
     {
       "uid": "net.neoforged",
       "name": "NeoForge",
-      "sha256": "7216c671c1eb2078f812506ab9786129c9c1ed7d87d7ff7e560f4ce18f8f4b96",
+      "sha256": "ab753ced42d4244f898b8357e46c5e7fcba73be6c120c0c9ea1cad95d4387068",
       "url": "net.neoforged/package.json"
     },
     {
       "uid": "net.fabricmc.fabric",
       "name": "Fabric",
-      "sha256": "579d8ea69c82f94e91e15f78bf74ca30350f7a299de65f0187645741885d0786",
+      "sha256": "2732345e8dd7dd574c9c3dc604b61728a804fe5360e5d6121e61141637158a00",
       "url": "net.fabricmc.fabric/package.json"
     },
     {
@@ -47,7 +47,7 @@
     {
       "uid": "net.minecraftforge",
       "name": "Forge",
-      "sha256": "d85f5deb457db00ab62ed31a6df6d953da0de9b2c4a879e65e7dc55546acd538",
+      "sha256": "0119c9a1b96529869e3130a0c5af8d083d9d2ffb311a95ce37217d0aee327c26",
       "url": "net.minecraftforge/package.json"
     }
   ]

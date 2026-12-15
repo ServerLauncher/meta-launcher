@@ -4,6 +4,32 @@
   "mcVersion": "26.4",
   "builds": [
     {
+      "build": "26.4.0.33-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-14T21:55:56.917671+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.33-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.33-beta/neoforge-26.4.0.33-beta-installer.jar",
+        "sha1": "5ab49d85f8cf6524655fa321d3c5912030bd60e7",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.4.0.32-beta",
+      "type": "snapshot",
+      "releaseTime": "2026-12-14T17:00:05.472389+00:00",
+      "recommended": false,
+      "download": {
+        "name": "neoforge-26.4.0.32-beta-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.4.0.32-beta/neoforge-26.4.0.32-beta-installer.jar",
+        "sha1": "5196b276c079ba4fde90063aef7a5a440f37c0c8",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
       "build": "26.4.0.31-beta",
       "type": "snapshot",
       "releaseTime": "2026-12-13T20:03:42.767997+00:00",
