@@ -3,9 +3,15 @@
   "uid": "paper",
   "name": "Paper",
   "recommended": [
-    "26.4"
+    "26.4.1"
   ],
   "versions": [
+    {
+      "mcVersion": "26.4.1",
+      "sha256": "eee0c2d9694a150af816e1f329169f30913847967c4bb8e07add960347f2f42f",
+      "url": "io.papermc.paper/26.4.1.json",
+      "latestBuild": "72"
+    },
     {
       "mcVersion": "26.4",
       "sha256": "8a6f29a69a12df8942329dcd82840645a4c7dfd1fba4e2288a28ef8ce05b3d62",

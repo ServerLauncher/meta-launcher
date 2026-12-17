@@ -3,9 +3,15 @@
   "uid": "net.minecraft",
   "name": "Mojang",
   "recommended": [
-    "26.4"
+    "26.4.1"
   ],
   "versions": [
+    {
+      "mcVersion": "26.4.1",
+      "sha256": "4e18efd98e3863af268319f3c11c57537920e05cbb68b3b54e1e3d7b92ebde9a",
+      "url": "net.minecraft/26.4.1.json",
+      "type": "release"
+    },
     {
       "mcVersion": "26.4.1-rc-4",
       "sha256": "dfbed7b9ee7a9b1b90af2ef54cf4e42c3b6d296f9c2b54a761b2de7942d3f312",
