@@ -4,6 +4,19 @@
   "mcVersion": "26.4",
   "builds": [
     {
+      "build": "26.4-67.0.7",
+      "type": "snapshot",
+      "releaseTime": "2026-12-17T21:22:59+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-26.4-67.0.7-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.4-67.0.7/forge-26.4-67.0.7-installer.jar",
+        "sha1": "2b4e6ff1de9af968bc4ebd251a5d469593a512a8",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
       "build": "26.4-67.0.6",
       "type": "snapshot",
       "releaseTime": "2026-12-16T04:10:28+00:00",

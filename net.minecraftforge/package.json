@@ -43,8 +43,14 @@
   ],
   "versions": [
     {
+      "mcVersion": "26.4.1",
+      "sha256": "1a98e95ca95ea552f3dfe958879d5c99c806b3bb0585b057e1ce9f17897f54c7",
+      "url": "net.minecraftforge/26.4.1.json",
+      "type": "stable"
+    },
+    {
       "mcVersion": "26.4",
-      "sha256": "fdaed648883c122ddbc0a06d0a0469478ca6c6079197cf093b243219e2e04f7d",
+      "sha256": "ec34f70f460c3b7fdfda8755605fa97b3bba2f1c8108cf2523ab599eb07f99a6",
       "url": "net.minecraftforge/26.4.json",
       "type": "stable"
     },
