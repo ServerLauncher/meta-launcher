@@ -4,6 +4,19 @@
   "mcVersion": "1.21.1",
   "builds": [
     {
+      "build": "1.21.1-52.1.22",
+      "type": "stable",
+      "releaseTime": "2026-12-18T20:35:57+00:00",
+      "recommended": true,
+      "download": {
+        "name": "forge-1.21.1-52.1.22-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.1-52.1.22/forge-1.21.1-52.1.22-installer.jar",
+        "sha1": "7747e17b19d2ec3524b5c47c10ba3e8703377773",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
       "build": "1.21.1-52.1.21",
       "type": "snapshot",
       "releaseTime": "2026-11-03T02:06:11+00:00",
@@ -18,9 +31,9 @@
     },
     {
       "build": "1.21.1-52.1.20",
-      "type": "stable",
+      "type": "snapshot",
       "releaseTime": "2026-10-15T03:28:48+00:00",
-      "recommended": true,
+      "recommended": false,
       "download": {
         "name": "forge-1.21.1-52.1.20-installer.jar",
         "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.21.1-52.1.20/forge-1.21.1-52.1.20-installer.jar",
