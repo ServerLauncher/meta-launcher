@@ -4,10 +4,23 @@
   "mcVersion": "26.4.1",
   "builds": [
     {
+      "build": "2669",
+      "type": "default",
+      "releaseTime": "2026-12-26T00:25:10.562000+00:00",
+      "recommended": true,
+      "download": {
+        "name": "purpur-26.4.1-2669.jar",
+        "url": "https://api.purpurmc.org/v2/purpur/26.4.1/2669/download",
+        "sha1": null,
+        "sha256": null,
+        "md5": "f2dff1e34763fa1170247b1c24629340"
+      }
+    },
+    {
       "build": "2668",
       "type": "default",
       "releaseTime": "2026-12-18T23:50:05.161000+00:00",
-      "recommended": true,
+      "recommended": false,
       "download": {
         "name": "purpur-26.4.1-2668.jar",
         "url": "https://api.purpurmc.org/v2/purpur/26.4.1/2668/download",
