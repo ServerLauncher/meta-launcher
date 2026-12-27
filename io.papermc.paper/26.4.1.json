@@ -4,10 +4,36 @@
   "mcVersion": "26.4.1",
   "builds": [
     {
+      "build": "93",
+      "type": "beta",
+      "releaseTime": "2026-12-27T15:04:23Z",
+      "recommended": true,
+      "download": {
+        "name": "paper-26.4.1-93.jar",
+        "url": "https://fill-data.papermc.io/v1/objects/ba670a4a7c901911a4c54a5ac234c20428db3ea5c50bacb11ca2c5d614f12d5f/paper-26.4.1-93.jar",
+        "sha1": null,
+        "sha256": "ba670a4a7c901911a4c54a5ac234c20428db3ea5c50bacb11ca2c5d614f12d5f",
+        "md5": null
+      }
+    },
+    {
+      "build": "92",
+      "type": "beta",
+      "releaseTime": "2026-12-27T12:58:54Z",
+      "recommended": false,
+      "download": {
+        "name": "paper-26.4.1-92.jar",
+        "url": "https://fill-data.papermc.io/v1/objects/e8771bf0b351d6c88977b00e019ce9f3a1c0ccbb7b0f2b42afefd99917cdceda/paper-26.4.1-92.jar",
+        "sha1": null,
+        "sha256": "e8771bf0b351d6c88977b00e019ce9f3a1c0ccbb7b0f2b42afefd99917cdceda",
+        "md5": null
+      }
+    },
+    {
       "build": "91",
       "type": "beta",
       "releaseTime": "2026-12-26T14:59:28Z",
-      "recommended": true,
+      "recommended": false,
       "download": {
         "name": "paper-26.4.1-91.jar",
         "url": "https://fill-data.papermc.io/v1/objects/c96f71504de828fc0faa5999668722d7b9c895959880eb29661a35916200ca8f/paper-26.4.1-91.jar",
