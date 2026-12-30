@@ -4,10 +4,23 @@
   "mcVersion": "26.1.2",
   "builds": [
     {
-      "build": "26.1.2-64.1.8",
+      "build": "26.1.2-64.1.9",
       "type": "stable",
-      "releaseTime": "2026-12-18T20:50:08+00:00",
+      "releaseTime": "2026-12-29T23:22:54+00:00",
       "recommended": true,
+      "download": {
+        "name": "forge-26.1.2-64.1.9-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.9/forge-26.1.2-64.1.9-installer.jar",
+        "sha1": "8f26fd34d6c43c8c95f208338a59c484fbbfe80a",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.1.2-64.1.8",
+      "type": "snapshot",
+      "releaseTime": "2026-12-18T20:50:08+00:00",
+      "recommended": false,
       "download": {
         "name": "forge-26.1.2-64.1.8-installer.jar",
         "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/26.1.2-64.1.8/forge-26.1.2-64.1.8-installer.jar",
