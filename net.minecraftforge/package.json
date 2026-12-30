@@ -29,6 +29,12 @@
     "1.16.3",
     "1.15.2",
     "1.14.4",
+    "1.12.2",
+    "1.12.1",
+    "1.12",
+    "1.11.2",
+    "1.11",
+    "1.10.2",
     "1.9",
     "1.8",
     "1.6.4",
@@ -134,7 +140,7 @@
     },
     {
       "mcVersion": "1.21.1",
-      "sha256": "111c6f91b63e3ff53f14dda823eb6e2db0af77ab6ada7132010c4f63f3f758e3",
+      "sha256": "9c549f7b9b048f3e0b216c31cdf86b2cfa0edb5b9131ba14f1ada0831f1074fa",
       "url": "net.minecraftforge/1.21.1.json",
       "type": "stable"
     },
@@ -278,19 +284,67 @@
     },
     {
       "mcVersion": "1.15",
-      "sha256": "2421b0d4b7acd243fa30076889c535291f1ef5780add6e74c3928ef6de974c43",
+      "sha256": "1b73bcd955d5e0c5dd8a7d5581081a06a8d69ec6946ec7145316a789cd136a70",
       "url": "net.minecraftforge/1.15.json",
       "type": "stable"
     },
     {
       "mcVersion": "1.14.4",
-      "sha256": "1f19e17cf12c33e11bb8e09a5696e9f22776ff88610a2ad85fec4acd37cd753d",
+      "sha256": "ae9cbc4d1ddf5e0532788e9e6228825411eb8f2ef3dc0b450dc6ce3be65b1485",
       "url": "net.minecraftforge/1.14.4.json",
       "type": "stable"
     },
     {
+      "mcVersion": "1.14.3",
+      "sha256": "79307246f12bd332bc3682edb5df19a830b05e8b397a5a24280183bbe7bae95a",
+      "url": "net.minecraftforge/1.14.3.json",
+      "type": "stable"
+    },
+    {
+      "mcVersion": "1.14.2",
+      "sha256": "c9cd1a2afaf41bb5f6903360e0b916096ec7f32fa7876f85c97e3e6683d84d45",
+      "url": "net.minecraftforge/1.14.2.json",
+      "type": "stable"
+    },
+    {
+      "mcVersion": "1.13.2",
+      "sha256": "de075a708696aeba9188fe55e06b27a980db3c3d4565c08eb72bb75908bd1099",
+      "url": "net.minecraftforge/1.13.2.json",
+      "type": "stable"
+    },
+    {
+      "mcVersion": "1.12.2",
+      "sha256": "f633fb4ea1f906abf5a00a546e19eef25638821d27f4f1701f1f502b95286b14",
+      "url": "net.minecraftforge/1.12.2.json",
+      "type": "stable"
+    },
+    {
+      "mcVersion": "1.12.1",
+      "sha256": "91b6f2ddf90b19d5b006490a13250cf7e86da29642cf4d492b4e50639bd9fb9a",
+      "url": "net.minecraftforge/1.12.1.json",
+      "type": "stable"
+    },
+    {
+      "mcVersion": "1.12",
+      "sha256": "743fa1b330708bc39e0cc96f78a43090f738c7ee93996cb6623d7cf52f1d2bd5",
+      "url": "net.minecraftforge/1.12.json",
+      "type": "stable"
+    },
+    {
+      "mcVersion": "1.11.2",
+      "sha256": "76c9b6eaaab1b9c85d1842a7338ddb8e76063cf24ec49fb75befd6eccc179542",
+      "url": "net.minecraftforge/1.11.2.json",
+      "type": "stable"
+    },
+    {
+      "mcVersion": "1.11",
+      "sha256": "742cac9192b5bac41815a2446cdaaaa1ab5a61722f97657a3199c611fb1e9219",
+      "url": "net.minecraftforge/1.11.json",
+      "type": "stable"
+    },
+    {
       "mcVersion": "1.10.2",
-      "sha256": "b523fc0ff20ace75bc5545e6772538eca4e73d613b58f0a4b043aa25a1dd44d3",
+      "sha256": "9f33de25edfb23132779a9cd4d7de391a31069dd8383d8832dc56517f80689fb",
       "url": "net.minecraftforge/1.10.2.json",
       "type": "stable"
     },
@@ -368,7 +422,7 @@
     },
     {
       "mcVersion": "1.5.2",
-      "sha256": "fb4ccfc460c1c6fbe6f6fa97dba20e82def0de4f3553a7e82a7e59bb78f5fb24",
+      "sha256": "f9b586ebe995b7d66eefffdb97008feb17c463247595931c09df75770a00ed9d",
       "url": "net.minecraftforge/1.5.2.json",
       "type": "stable"
     }

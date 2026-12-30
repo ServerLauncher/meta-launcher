@@ -4,6 +4,279 @@
   "mcVersion": "1.10.2",
   "builds": [
     {
+      "build": "1.10.2-12.18.3.2511",
+      "type": "stable",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": true,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2511-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2511/forge-1.10.2-12.18.3.2511-installer.jar",
+        "sha1": "641236a90140cbd6cd1425b2115ee6ee026789ce",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2488",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2488-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2488/forge-1.10.2-12.18.3.2488-installer.jar",
+        "sha1": "8efd3ed4dbc5d5c0a220c95961f59704dd65d8e0",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2477",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2477-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2477/forge-1.10.2-12.18.3.2477-installer.jar",
+        "sha1": "a3bec13e727630aac8de217ab318ad06756b0293",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2422",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2422-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2422/forge-1.10.2-12.18.3.2422-installer.jar",
+        "sha1": "fb5311aedb57aacadd769ccde908fecdb4e1d98c",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2316",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2316-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2316/forge-1.10.2-12.18.3.2316-installer.jar",
+        "sha1": "43adc42041c0e1e576064f652825bc00f7c89183",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2297",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2297-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2297/forge-1.10.2-12.18.3.2297-installer.jar",
+        "sha1": "a2b6f8579a82bca2e5393183596b419042dfdfd6",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2281",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2281-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2281/forge-1.10.2-12.18.3.2281-installer.jar",
+        "sha1": "3a25f8a9d95d4c011a5860e3833910e86ea5f23c",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2272",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2272-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2272/forge-1.10.2-12.18.3.2272-installer.jar",
+        "sha1": "2c3cb54db829b479bd9d392f6f71f1f08bc34893",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2254",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2254-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2254/forge-1.10.2-12.18.3.2254-installer.jar",
+        "sha1": "12d1e0b0fa991d61a953cd56fb28c8c2e3fb5f42",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2239",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2239-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2239/forge-1.10.2-12.18.3.2239-installer.jar",
+        "sha1": "9628e526978e6417ae5fcad8fabb49d2751b8cc7",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2234",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2234-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2234/forge-1.10.2-12.18.3.2234-installer.jar",
+        "sha1": "0d36e669022754b31963ce74b7649eb9642e095e",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2221",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:20+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2221-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2221/forge-1.10.2-12.18.3.2221-installer.jar",
+        "sha1": "686045e6fbab1d17023c337764c765500b24e92e",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2219",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:19+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2219-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2219/forge-1.10.2-12.18.3.2219-installer.jar",
+        "sha1": "786767210f990eda12cabffc674b614a9281991f",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2217",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:19+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2217-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2217/forge-1.10.2-12.18.3.2217-installer.jar",
+        "sha1": "8ce2f81891d1a4f07903e21366fc4ade742cd3db",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2215",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:19+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2215-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2215/forge-1.10.2-12.18.3.2215-installer.jar",
+        "sha1": "8385cf21e1b691f41b26ae241a8e80e968024e2f",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2209",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:19+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2209-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2209/forge-1.10.2-12.18.3.2209-installer.jar",
+        "sha1": "a2f84a9951f845c3936ec3c9cf188a5d41e53540",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2202",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:19+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2202-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2202/forge-1.10.2-12.18.3.2202-installer.jar",
+        "sha1": "5c46731738b3ffcb54ae6165f989d6b3b5144252",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.3.2185",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:19+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.3.2185-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.3.2185/forge-1.10.2-12.18.3.2185-installer.jar",
+        "sha1": "6e5360be74caedeb88ad1f4c2ecdb1384bb0ce18",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.2.2183",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:19+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.2.2183-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.2.2183/forge-1.10.2-12.18.2.2183-installer.jar",
+        "sha1": "68a514f5905b18f03050f79d367bc4dac3eba51b",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.2.2182",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:19+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.2.2182-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.2.2182/forge-1.10.2-12.18.2.2182-installer.jar",
+        "sha1": "7eb1b513bd2fd9df7904976d8cc42c3d6bbf1176",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.2.2179",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:19+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.2.2179-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.2.2179/forge-1.10.2-12.18.2.2179-installer.jar",
+        "sha1": "c18c344eb5cd8769faa704d4019b61561f1c5df5",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
       "build": "1.10.2-12.18.2.2171",
       "type": "snapshot",
       "releaseTime": "2022-11-22T09:34:19+00:00",
@@ -329,6 +602,32 @@
       }
     },
     {
+      "build": "1.10.2-12.18.2.2109",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:18+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.2.2109-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.2.2109/forge-1.10.2-12.18.2.2109-installer.jar",
+        "sha1": "43448b1032b4e59ea0cae7a51829c6eba3dfb196",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "1.10.2-12.18.2.2108",
+      "type": "snapshot",
+      "releaseTime": "2022-11-22T09:34:18+00:00",
+      "recommended": false,
+      "download": {
+        "name": "forge-1.10.2-12.18.2.2108-installer.jar",
+        "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.10.2-12.18.2.2108/forge-1.10.2-12.18.2.2108-installer.jar",
+        "sha1": "d923ed4c917f18418cc382cae7aa9b2d0a2c1bf3",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
       "build": "1.10.2-12.18.2.2107",
       "type": "snapshot",
       "releaseTime": "2022-11-22T09:34:18+00:00",
@@ -344,7 +643,7 @@
     {
       "build": "1.10.2-12.18.2.2106",
       "type": "snapshot",
-      "releaseTime": null,
+      "releaseTime": "2022-11-22T09:34:18+00:00",
       "recommended": false,
       "download": {
         "name": "forge-1.10.2-12.18.2.2106-installer.jar",
