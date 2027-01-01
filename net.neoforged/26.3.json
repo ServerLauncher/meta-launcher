@@ -4,6 +4,45 @@
   "mcVersion": "26.3",
   "builds": [
     {
+      "build": "26.3.0.122",
+      "type": "stable",
+      "releaseTime": "2027-01-01T15:36:45.010831+00:00",
+      "recommended": true,
+      "download": {
+        "name": "neoforge-26.3.0.122-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.122/neoforge-26.3.0.122-installer.jar",
+        "sha1": "6351d8eaac931c7c0ae2c2250bfbeb9ca59d6a6b",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.3.0.121",
+      "type": "stable",
+      "releaseTime": "2027-01-01T15:30:52.714661+00:00",
+      "recommended": true,
+      "download": {
+        "name": "neoforge-26.3.0.121-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.121/neoforge-26.3.0.121-installer.jar",
+        "sha1": "00e7f95b48e001a4aaea6361e725938f5f8bd2fb",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
+      "build": "26.3.0.120",
+      "type": "stable",
+      "releaseTime": "2027-01-01T12:39:06.802291+00:00",
+      "recommended": true,
+      "download": {
+        "name": "neoforge-26.3.0.120-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.120/neoforge-26.3.0.120-installer.jar",
+        "sha1": "13cdb5f2f1a9c7b779ca02376ba751e8f20a891f",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
       "build": "26.3.0.119",
       "type": "stable",
       "releaseTime": "2026-12-02T03:13:23.196388+00:00",
