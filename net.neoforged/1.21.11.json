@@ -4,6 +4,19 @@
   "mcVersion": "1.21.11",
   "builds": [
     {
+      "build": "21.11.49",
+      "type": "stable",
+      "releaseTime": "2027-01-02T14:57:43.508352+00:00",
+      "recommended": true,
+      "download": {
+        "name": "neoforge-21.11.49-installer.jar",
+        "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/21.11.49/neoforge-21.11.49-installer.jar",
+        "sha1": "903b099af1fd9bad36496fd4dc76ff8c191ecd89",
+        "sha256": null,
+        "md5": null
+      }
+    },
+    {
       "build": "21.11.48",
       "type": "stable",
       "releaseTime": "2026-10-15T01:41:02.761080+00:00",
